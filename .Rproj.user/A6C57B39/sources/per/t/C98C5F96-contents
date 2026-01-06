@@ -1,0 +1,412 @@
+---
+title: "Analyse des instances des fournisseurs Internet"
+subtitle: "Région de Sousse - Année 2025"
+author: "IMEN BEN DHIAB"
+date: "06/01/2025"
+format: 
+  revealjs:
+    scrollable: true
+    theme: default
+    slide-number: true
+    code-tools: true
+    code-fold: false
+webr:
+  packages: 
+    - ggplot2
+    - dplyr
+    - plotly
+    - scales
+  show-startup-message: false
+filters:
+  - webr
+---
+<style>
+.reveal .slide-title,
+.reveal .title,
+.reveal .subtitle,
+.reveal .quarto-title-author,
+.reveal .date {
+  color: #4a5f7f;
+}
+.reveal .title {
+  margin-bottom: 90px;
+}
+</style>
+
+```{webr-r}
+#| include: false
+#| echo: false
+
+# Chargement global pour WebR
+url <- "https://raw.githubusercontent.com/BenDhiabImen1980/Instance_Projet/refs/heads/main/instances_clean_v1.csv"
+data_clean <- read.csv(url)
+```
+
+## [Plan]{style="color: #4a5f7f;"}
+
+1. Introduction et Contexte
+
+2. Exploration des Données
+
+3. Analyse de Distribution des Motifs d'Instance
+
+4. Analyse de la Charge par Unité Traitante
+
+5. Analyse des Tendances Temporelles
+
+6. Segmentation par Type d'Offre
+
+7. Synthèse et Recommandations Stratégiques
+
+8. Conclusion
+
+---
+
+
+# [Introduction et contexte de l'étude]{style="color: #4a5f7f;"} {.center}
+
+
+---
+
+## Introduction
+
+Cette étude analyse les demandes d’abonnement Internet en instance dans la région de Sousse à travers des indicateurs clés de performance (KPI).
+
+### Objectifs
+
+::: fragment
+-   Identifier les motifs récurrents de blocage
+:::
+
+::: fragment
+-   Quantifier leur impact sur la qualité de service
+:::
+
+::: fragment
+-   Fournir des données exploitables pour optimiser le processus de traitement des demandes
+:::
+
+---
+
+## Contexte de l’étude
+
+-   **Période analysée** : Année 2025\
+-   **Zone géographique** : Région de Sousse\
+-   **Cadre** : Demandes d’abonnement Internet en attente de traitement\
+-   **Enjeu principal** : identifier les axes d'amélioration prioritaires
+
+---
+
+# [Exploration des données]{style="color: #4a5f7f;"} {.center}
+
+---
+
+
+Aperçu des premières lignes pour comprendre la structure et le contenu des données.
+
+```{webr-r} 
+#| echo: false
+#| fig-width: 10
+#| fig-height: 7
+#| out-width: "100%"
+
+head(data_clean, 2)
+
+```
+
+Le dataset contient **4723** enregistrements décrites par **19** variables.
+
+<br>
+
+Les données sont composées de variables numériques, catégorielles et temporelles.
+
+---
+
+Les variables clés utilisées dans l’analyse sont le **motif** de l’instance, **l’unité traitante**, **le type d’offre** et **la date**.
+
+<br>
+
+Le dataset ne présente pas de valeurs manquantes significatives, ce qui permet une analyse fiable.
+
+<br>
+
+Certaines catégories apparaissent plus fréquemment que d’autres, indiquant une concentration des demandes sur des motifs spécifiques.
+
+<br>
+
+L’analyse est limitée à la région de Sousse pour l’année 2025, ce qui restreint la généralisation des résultats.
+
+---
+
+#  [Analyse de Distribution des Motifs d'Instance]{style="color: #4a5f7f;"} {.center}
+
+---
+
+## Répartition des motifs principaux
+
+<br>
+
+```{webr-r}
+#| echo: false
+#| fig-width: 10
+#| fig-height: 7
+#| out-width: "100%"
+source("https://raw.githubusercontent.com/BenDhiabImen1980/Instance_Projet/refs/heads/main/04_Analyse_Motif.R")
+```
+<br>
+
+- La saturation représente 81,6 % des motifs d’instances.
+<br>
+- Le manque de couverture reste loin derrière (11,3 %).
+<br>
+- Les autres causes sont marginales (< 3 %).
+<br>
+
+**Les efforts doivent se concentrer en priorité sur l’augmentation de capacité réseau, puis sur le comblement des zones non couvertes.**
+
+---
+
+# [Analyse de la Charge par Unité Traitante]{style="color: #4a5f7f;"} {.center}
+
+---
+
+Visualisation du nombre d’instances traitées par chaque unité pour identifier les unités les plus sollicitées.
+
+<br>
+
+```{webr-r}
+#| echo: false
+#| fig-width: 10
+#| fig-height: 7
+#| out-width: "100%"
+
+source("https://raw.githubusercontent.com/BenDhiabImen1980/Instance_Projet/refs/heads/main/05_Analyse_MotifUnite.R")
+```
+<br>
+
+**La saturation réseau** représente de façon homogène **80–90 %** des instances dans toutes les unités, ce qui traduit un problème **structurel de capacité** plutôt qu’un incident localisé.
+
+<br>
+
+**U.I.S SAHLOUL** est l’unité la plus chargée **(≈ 1 450 instances)**, devant **KANTAOUI** et **SOUSSE**, et constitue donc une priorité d’intervention pour **le renforcement de capacité** et **le désengorgement du réseau**.
+
+---
+
+# [Analyse des Tendances Temporelles]{style="color: #4a5f7f;"} {.center}
+
+---
+
+## Évolution mensuelle des instances
+
+```{webr-r}
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-width: 10
+#| fig-height: 7
+#| out-width: "100%"
+
+source("https://raw.githubusercontent.com/BenDhiabImen1980/Instance_Projet/refs/heads/main/06_Analyse_Temporelle.R")
+```
+<br>
+
+Le volume d’instances suit **une tendance haussière** en 2025, avec **un pic** marqué en **septembre–octobre** (> 700 instances), soit environ 3× janvier.
+
+<br> 
+
+La fin d’année correspond à une période **critique de saturation**, à adresser par **un renforcement ciblé des capacités** et **une planification des équipes** sur ces mois.
+
+---
+
+# [Segmentation par Type d'Offre]{style="color: #4a5f7f;"} {.center}
+
+---
+
+## Répartition des instances par type d'offre
+
+<br>
+
+```{webr-r}
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-width: 10
+#| fig-height: 7
+#| out-width: "100%"
+
+source("https://raw.githubusercontent.com/BenDhiabImen1980/Instance_Projet/refs/heads/main/07_Analyse_Par_Offre.R")
+```
+Les offres de gros **prépayées (VDSL et ADSL)** concentrent **79,4%** des instances (3 445 / 4 327).
+À elles seules, les offres **VDSL de gros** représentent **51%** du total (2 218 instances), soit **plus de la moitié** de la demande, très loin devant les offres Waffi 2020 (18,4%) et VDSL PRO (0,6%).
+
+<br>
+
+La volumétrie met en évidence une ultra-concentration du **risque opérationnel** sur les offres de gros prépayées, cœur de l’activité **B2B/wholesale**.
+
+<br>
+
+Chaque incident sur ces produits a un **effet démultiplicateur** sur les clients finaux via les partenaires, ce qui en fait un levier **prioritaire de pilotage et d’investissement** (capacité, qualité de service, fiabilité).
+
+<br>
+
+Ces offres doivent être considérées comme des **produits stratégiques** à très forte **criticité**, nécessitant un **plan d’action dédié** et un **suivi renforcé**.
+
+---
+
+## Relation Offre - Motif principal
+
+<br>
+
+```{webr-r}
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-width: 10
+#| fig-height: 7
+#| out-width: "100%"
+
+source("https://raw.githubusercontent.com/BenDhiabImen1980/Instance_Projet/refs/heads/main/08_Analyse_Offre_Par_Motif.R")
+
+```
+<br>
+
+Les **offres de gros prépayées** (VDSL et ADSL) dominent largement avec plusieurs centaines d'instances chacune, toutes causées par la **Saturation**.
+
+<br>
+
+Les offres Waffi (2020) génèrent un volume modéré également lié à la saturation. Seule l'offre **VDSL PRO GU FSI 2022** présente un motif différent: le **Manque de couverture**, mais avec un volume très faible.
+
+<br>
+
+La **saturation du réseau est le problème majeur** elle impacte principalement **les offres de gros**.
+
+Les difficultés proviennent surtout de **la capacité** et non de l’extension géographique
+
+---
+
+# [Synthèse et Recommandations Stratégiques]{style="color: #4a5f7f;"} {.center}
+
+---
+
+## [Synthèse]{style="color: #4a5f7f;"}
+
+<br>
+
+**- Dominance d’un facteur unique**
+
+<br>
+
+L’analyse révèle une concentration extrême des incidents autour d’un seul motif : la saturation du réseau, représentant plus de 80 % des occurrences, ce qui traduit un goulot d’étranglement structurel de l’infrastructure.
+
+---
+
+<br>
+
+**- Problème systémique et non localisé**
+
+<br>
+
+La saturation est observée de manière homogène sur l’ensemble des unités traitantes, indiquant un risque systémique plutôt qu’un dysfonctionnement isolé ou géographique.
+
+---
+
+<br>
+
+**- Dynamique temporelle aggravante**
+
+<br>
+
+La tendance temporelle met en évidence une croissance progressive de la charge, culminant sur des pics saisonniers marqués, révélateurs d’une inadéquation entre capacité disponible et demande réelle.
+
+---
+
+<br>
+
+**- Risque de concentration produit**
+
+<br>
+
+Près de 80 % des instances sont générées par deux offres de gros,
+traduisant une forte dépendance opérationnelle à un nombre très
+
+limité de produits à fort volume.
+
+---
+
+<br>
+
+**- Effet de levier élevé sur le B2B**
+
+<br>
+
+Les offres de gros concernent des partenaires et revendeurs, amplifiant l’impact de chaque incident et augmentant significativement le risque opérationnel et réputationnel.
+
+---
+
+## [Recommandations]{style="color: #4a5f7f;"}
+
+<br>
+
+**- Priorisation des investissements**
+
+<br>
+
+Concentrer les efforts d’extension de capacité sur les infrastructures supportant les offres VDSL/ADSL de gros, afin de maximiser le retour sur investissement.
+
+---
+
+<br>
+
+**- Renforcement ciblé des unités critiques**
+
+<br>
+
+Mettre en œuvre un plan de montée en charge prioritaire sur les unités à forte volumétrie (ex. SAHLOUL), identifiées comme points de pression majeurs.
+
+---
+
+<br>
+
+**- Anticipation des pics saisonniers**
+
+<br>
+
+Déployer une planification proactive des ressources (capacité réseau, équipes opérationnelles) sur les périodes historiquement critiques.
+
+---
+
+<br>
+
+**- Réduction du risque de concentration**
+
+<br>
+
+Encourager une diversification du portefeuille d’offres afin de limiter la dépendance excessive aux produits dominants.
+
+---
+
+# [Conclusion ]{style="color: #4a5f7f;"} {.center}
+
+---
+
+::: fragment
+-   **Les résultats révèlent une saturation structurelle du réseau et une concentration critique des incidents sur quelques offres de gros.**
+:::
+
+::: fragment
+-   **L’écart entre demande et capacité constitue le principal facteur de risque.**
+:::
+
+::: fragment
+-   **Une approche data-driven permet d’identifier des leviers de priorisation clairs afin d’optimiser les investissements, renforcer la résilience du réseau et maximiser l’impact business.**
+:::
+
+---
+
+::: {style="text-align: center; margin-top: 5%;"}
+
+# [Merci pour votre attention!]{style="color: #4a5f7f;"}
+:::
+---
+
+

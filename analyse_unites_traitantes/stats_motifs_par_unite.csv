@@ -1,0 +1,31 @@
+"Unité Traitante","Motif","Nombre","Pourcentage_Unite","Total_Unite"
+"UGS SOUSSE CENTRE","Non Éligible",12,21.1,57
+"UGS SOUSSE CENTRE","Saturation",45,78.9,57
+"UGS SOUSSE NORD","Saturation",70,100,70
+"ULS KANTAOUI","Cable Volé",2,0.2,1095
+"ULS KANTAOUI","Manque Autorisation",4,0.4,1095
+"ULS KANTAOUI","Manque d'information",35,3.2,1095
+"ULS KANTAOUI","Manque de couverture",229,20.9,1095
+"ULS KANTAOUI","Manque équipement",32,2.9,1095
+"ULS KANTAOUI","Non Éligible",22,2,1095
+"ULS KANTAOUI","Saturation",771,70.4,1095
+"ULS MSAKEN","Cable Volé",15,2.3,660
+"ULS MSAKEN","Manque Autorisation",7,1.1,660
+"ULS MSAKEN","Manque d'information",50,7.6,660
+"ULS MSAKEN","Manque de couverture",61,9.2,660
+"ULS MSAKEN","Manque équipement",9,1.4,660
+"ULS MSAKEN","Non Éligible",5,0.8,660
+"ULS MSAKEN","Saturation",513,77.7,660
+"ULS SAHLOUL","Cable Volé",7,0.5,1439
+"ULS SAHLOUL","Manque Autorisation",4,0.3,1439
+"ULS SAHLOUL","Manque d'information",18,1.3,1439
+"ULS SAHLOUL","Manque de couverture",96,6.7,1439
+"ULS SAHLOUL","Manque équipement",26,1.8,1439
+"ULS SAHLOUL","Non Éligible",15,1,1439
+"ULS SAHLOUL","Saturation",1273,88.5,1439
+"ULS SOUSSE","Manque Autorisation",8,0.8,1006
+"ULS SOUSSE","Manque d'information",21,2.1,1006
+"ULS SOUSSE","Manque de couverture",104,10.3,1006
+"ULS SOUSSE","Manque équipement",10,1,1006
+"ULS SOUSSE","Non Éligible",6,0.6,1006
+"ULS SOUSSE","Saturation",857,85.2,1006

@@ -1,0 +1,73 @@
+
+graphe camembert:
+
+**Observation :** La **Saturation** représente à elle seule **81,6%** des cas,
+soit plus de **8 instances sur 10**. Le deuxième motif, 
+le **Manque de couverture** (11,3%), est largement distancé.
+Les autres motifs restent marginaux avec moins de 3% chacun.
+
+**Interprétation :** Ce graphique révèle un **problème critique unique et majeur** :
+la **saturation du réseau**. 
+Cette concentration massive indique que l'infrastructure actuelle est 
+**insuffisante** pour absorber la demande. Les investissements doivent se
+concentrer en **priorité absolue** sur l'**extension des capacités réseau**.
+Le manque de couverture (11,3%) constitue un axe secondaire mais nécessite également 
+attention.
+***********************************************************************************
+
+graphe Motif Par Unité
+
+**Observation :** La **Saturation** domine largement dans **toutes 
+les unités traitantes**, représentant environ **80-90%** des instances. 
+L'unité **U.I.S SAHLOUL** affiche le volume le plus élevé avec près de **1 450 
+instances**, suivie par **U.I.S KANTAOUI** (~1 100) et **U.I.S SOUSSE** (~1 000).
+
+
+**Interprétation :** Ce graphique révèle un **problème structurel majeur** : 
+la saturation du réseau est **généralisée** et non limitée à une zone spécifique. 
+L'unité SAHLOUL nécessite une **intervention prioritaire** compte tenu de
+sa charge exceptionnelle. Les investissements en **extension du réseau** et
+**augmentation de la capacité des équipements** sont cruciaux pour
+toutes les unités,particulièrement celles à fort volume.
+***********************************************************************************
+
+Analyse Temporelle
+
+**Observation :** Le nombre d'instances présente une **tendance croissante**
+au fil de l'année 2025, avec un **pic significatif en septembre-octobre**
+(plus de 700 instances), représentant près de **trois fois** le volume de janvier.
+
+<br> 
+
+**Interprétation :** Cette augmentation progressive révèle une 
+**saturation du réseau** et une **croissance de la demande** en fin d'année.
+Les mois de septembre et octobre nécessitent un **renforcement des équipes**
+et une **planification anticipée des ressources** pour absorber la charge 
+exceptionnelle.
+***********************************************************************************
+
+Analyse Par Type d'Offre
+
+**Observation :** Les **deux offres de gros prépayées** (VDSL et ADSL) représentent
+à elles seules **79,4% du total des instances** (3 445 sur 4 327). L'offre **VDSL
+de gros** domine massivement avec **2 218 instances (51%)**, soit **plus de 
+la moitié** de toutes les demandes. Les offres Waffi 2020 arrivent loin derrière
+(18,4% cumulés), tandis que l'offre VDSL PRO reste marginale (0,6%).
+
+**Interprétation :** 
+
+- **Concentration extrême** : Deux produits génèrent 80% des problèmes, révélant
+une **dépendance critique** à ces offres de gros (B2B/wholesale).
+
+- **Impact démultiplié** : Ces offres concernent probablement des **revendeurs
+et opérateurs partenaires**, ce qui signifie que chaque instance bloquée affecte 
+**potentiellement des dizaines de clients finaux**.
+
+- **Stratégie d'investissement** : Les ressources et investissements doivent
+être **prioritairement allouées aux infrastructures supportant les offres VDSL/ADSL
+de gros** pour maximiser l'impact sur la satisfaction client globale.
+
+- **Risque commercial** : La forte concentration sur ces offres représente un 
+**risque de réputation** auprès des partenaires B2B et nécessite une action immédiate.
+*************************************************************************************
+

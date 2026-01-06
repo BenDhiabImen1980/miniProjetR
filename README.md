@@ -59,8 +59,8 @@ rinstall.packages(c(
 
 🚀 Installation et Utilisation
 1. Cloner le repository
-bashgit clone https://github.com/BenDhiabImen1980/Instance_Projet.git
-cd Instance_Projet
+bashgit clone https://github.com/BenDhiabImen1980/miniProjetR.git
+cd mini_Projet
 2. Installer les dépendances R
 Ouvrez R ou RStudio et exécutez :
 rinstall.packages(c("ggplot2", "dplyr", "plotly", "scales", "readr", "skimr"))
